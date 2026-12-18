@@ -69,6 +69,14 @@ export function ProjectEntry({ project, index, full = false }: Props) {
           )}
           {project.repoUrl && project.repoNote && ' — '}
           {project.repoNote && <span>{project.repoNote}</span>}
+          {project.links?.map((link, i) => (
+            <span key={link.url}>
+              {(i > 0 || project.repoUrl) && ' · '}
+              <a href={link.url} target="_blank" rel="noreferrer">
+                {link.label} ↗
+              </a>
+            </span>
+          ))}
         </p>
       </div>
     </article>

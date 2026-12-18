@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion, useScroll, useTransform } from "motion/react";
-import { projects } from "../data/projects";
+import { soloProjects } from "../data/projects";
 import { ProjectEntry } from "../components/ProjectEntry";
 import "./Home.css";
 
@@ -16,11 +16,11 @@ export function Home() {
   return (
     <>
       <section className="hero shell" ref={heroRef}>
-        <span className="eyebrow">ADS · 2º semestre · Estácio SC</span>
+        <span className="eyebrow">ADS · 3º semestre · Estácio SC</span>
         <h1>Leonardo Bruchez</h1>
         <p className="hero-tagline">
-          Construindo em React e Node fora de aula, migrando aos poucos pra
-          segurança —{" "}
+          Construindo em React e Node fora de aula, indo cada vez mais pra
+          back-end, infra e cloud AWS —{" "}
           <Link to="/curriculo">a trajetória completa tá no currículo</Link>.
         </p>
 
@@ -66,15 +66,15 @@ export function Home() {
         viewport={{ once: true, margin: "-10% 0px" }}
         transition={{ duration: 0.5, ease: "easeOut" }}
       >
-        <span className="eyebrow">projetos recentes</span>
-        <h2>O que andei construindo</h2>
+        <span className="eyebrow">projetos</span>
+        <h2>Feitos por mim, do zero</h2>
         <div className="project-list">
-          {projects.map((project, i) => (
+          {soloProjects.slice(0, 3).map((project, i) => (
             <ProjectEntry key={project.slug} project={project} index={i + 1} />
           ))}
         </div>
         <p className="see-all">
-          <Link to="/projetos">todos os projetos, com mais detalhe →</Link>
+          <Link to="/projetos">todos os projetos, incluindo os conduzidos com IA →</Link>
         </p>
       </motion.section>
     </>

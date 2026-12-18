@@ -14,7 +14,19 @@
 }
 
 .projects-page .project-list {
-  margin-top: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.projects-group-title {
+  margin-top: var(--space-5);
+  font-size: 1.4rem;
+}
+
+.projects-group-note {
+  margin-top: var(--space-1);
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
 }
 
 .projects-page .see-all {
