@@ -124,10 +124,8 @@ export function Resume() {
             configurei domínios no Registro.br pros sites de clientes.
           </p>
           <p>
-            Em estudo agora: Java pra back-end (curso da Rocketseat), PostgreSQL
-            e SQL (faculdade e Rocketseat), e na infraestrutura, noções de redes
-            e Linux (Debian),
-            além de fundamentos de segurança da informação. Python eu tive como
+            Em estudo agora: Java pra back-end (curso da Rocketseat) e banco de
+            dados com PostgreSQL e SQL (faculdade e Rocketseat). Python eu tive como
             matéria na faculdade e usei numa imersão da Rocketseat — sei o
             básico, mas ainda não domino. Back-end, infra e cloud (AWS) são onde
             quero focar daqui pra frente.
