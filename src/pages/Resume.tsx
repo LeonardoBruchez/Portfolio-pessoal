@@ -57,7 +57,8 @@ export function Resume() {
         Estudo programação desde janeiro de 2025 — o primeiro contato foi numa
         imersão de back-end no fim de 2024. Ainda no início da faculdade, mas já
         com uma boa base em HTML, CSS e JavaScript, vários projetos pequenos
-        feitos sozinho e sites publicados pra clientes. Hoje lidero o AWS Student Builder Group da Estácio São José.
+        feitos sozinho e um site publicado pra um familiar. Hoje lidero o AWS
+        Student Builder Group da Estácio São José.
         Busco estágio em desenvolvimento (back-end/full stack) ou
         infraestrutura de TI, com interesse em Cloud/AWS e DevOps, pra aprender
         com gente mais experiente e trocar o "aprendi sozinho" por "aprendi em
@@ -98,11 +99,11 @@ export function Resume() {
               </dd>
             </div>
             <div>
-              <dt>Desenvolvedor Web Freelancer</dt>
+              <dt>Desenvolvimento Web — Projetos Pessoais</dt>
               <dd>
-                Set/2025 – mar/2026. Criação e publicação de sites para clientes
-                (HTML/CSS/JS e React), deploy na Vercel e configuração de
-                domínios.
+                Set/2025 – mar/2026. Criação de um site para um familiar e de
+                projetos próprios, com deploy na Vercel e configuração de
+                domínio no Registro.br (como o bruchez.dev).
               </dd>
             </div>
             <div>
@@ -120,8 +121,8 @@ export function Resume() {
             O que eu domino hoje é HTML5, CSS3 e JavaScript — é com eles que fiz
             meus projetos sozinho, do zero. React e Node.js eu estudei nos
             cursos da Rocketseat e tenho uma base, mas ainda não domino. Na
-            parte de publicar, já fiz deploy na Vercel e
-            configurei domínios no Registro.br pros sites de clientes.
+            parte de publicar, já fiz deploy na Vercel e configurei domínio no
+            Registro.br — no site que fiz pra um familiar e neste portfólio.
           </p>
           <p>
             Em estudo agora: Java pra back-end (curso da Rocketseat) e banco de
