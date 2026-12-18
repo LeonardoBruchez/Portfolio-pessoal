@@ -56,9 +56,8 @@ export function Resume() {
       <p className="resume-intro">
         Estudo programação desde janeiro de 2025 — o primeiro contato foi numa
         imersão de back-end no fim de 2024. Ainda no início da faculdade, mas já
-        escrevendo HTML, CSS, JavaScript e React fora de aula há tempo
-        suficiente pra ter projetos de verdade rodando — e sites publicados pra
-        clientes. Hoje lidero o AWS Student Builder Group da Estácio São José.
+        com uma boa base em HTML, CSS e JavaScript, vários projetos pequenos
+        feitos sozinho e sites publicados pra clientes. Hoje lidero o AWS Student Builder Group da Estácio São José.
         Busco estágio em desenvolvimento (back-end/full stack) ou
         infraestrutura de TI, com interesse em Cloud/AWS e DevOps, pra aprender
         com gente mais experiente e trocar o "aprendi sozinho" por "aprendi em
@@ -118,9 +117,10 @@ export function Resume() {
 
           <h2>Como trabalho</h2>
           <p>
-            No dia a dia uso HTML5, CSS3, JavaScript e React — essa parte já tá
-            além do que a grade cobriu até agora. Node.js dá conta do backend
-            dos meus projetos. Na parte de publicar, já fiz deploy na Vercel e
+            O que eu domino hoje é HTML5, CSS3 e JavaScript — é com eles que fiz
+            meus projetos sozinho, do zero. React e Node.js eu estudei nos
+            cursos da Rocketseat e tenho uma base, mas ainda não domino. Na
+            parte de publicar, já fiz deploy na Vercel e
             configurei domínios no Registro.br pros sites de clientes.
           </p>
           <p>

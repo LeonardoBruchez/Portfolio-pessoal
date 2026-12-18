@@ -19,7 +19,7 @@ export function Home() {
         <span className="eyebrow">ADS · 3º semestre · Estácio SC</span>
         <h1>Leonardo Bruchez</h1>
         <p className="hero-tagline">
-          Construindo em React e Node fora de aula, indo cada vez mais pra
+          Base em HTML, CSS e JavaScript, estudando Java e indo cada vez mais pra
           back-end, infra e cloud AWS —{" "}
           <Link to="/curriculo">a trajetória completa tá no currículo</Link>.
         </p>
@@ -43,9 +43,12 @@ export function Home() {
               <span className="tok-var">dev</span> = {"{"}
               {"\n"} name: <span className="tok-str">'Leonardo Bruchez'</span>,
               {"\n"} base: <span className="tok-str">'São José, SC'</span>,
-              {"\n"} stack: [<span className="tok-str">'React'</span>,{" "}
-              <span className="tok-str">'Node'</span>,{" "}
-              <span className="tok-str">'security'</span>],
+              {"\n"} stack: [<span className="tok-str">'HTML'</span>,{" "}
+              <span className="tok-str">'CSS'</span>,{" "}
+              <span className="tok-str">'JavaScript'</span>],
+              {"\n"} learning: [<span className="tok-str">'Java'</span>,{" "}
+              <span className="tok-str">'PostgreSQL'</span>,{" "}
+              <span className="tok-str">'AWS'</span>],
               {"\n"} system: [<span className="tok-str">'Windows'</span>,{" "}
               <span className="tok-str">'Linux'</span>,{"\n"} dailyTools: [
               <span className="tok-str">'VS Code'</span>,{" "}
